@@ -26,5 +26,5 @@ Cloth adds another property file to the game called `server.gamerules`. Gamerule
 - dosleepvote <boolean> : if the sleepvote system should be active
 - inverseskeletonjockeyspawnrate <integer> : the chance for a skeleton jockey to spawn on a spider. Lower values = higher rates
 - itemidblacklist <string> : Contains a string of blocked item ids, seperated by spaces.
-- domobtrample <boolean> : if non-player entities should trample crops.
+- domoderntrample <boolean> : if crop trampling should work like it does in modern versions.
 - 
