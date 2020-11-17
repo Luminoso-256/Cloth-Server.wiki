@@ -2,7 +2,7 @@ Cloth adds extensive features in varying parts of the game:
 
 #### QOL/Commands
 - backported lighting system from beta to lessen chunk lighting errors
-- `/kill` to kill a player (Vanilla implementation is bugged)
+- fixed `/kill` as vanilla implementation is bugged
 - `/heal` to heal a player
 - ingame read out of `/help`
 - `/sleepvote` for sleep-vote related commands
