@@ -10,7 +10,8 @@ Cloth adds extensive features in varying parts of the game:
 - lua scripting system for plugins (Stitch)
 - `/give` takes a string name for each block, the string -> id mappings are specififyable in the cloth config file `blocks.mappings`
 - `/giveid` added to take raw block ID input
-- 
+- `/tpcord` - teleports a given player to a specified set of cords
+- `/version` - reports the cloth version
 
 #### Server Properties
 - seed support with the `seed`property <integer>
