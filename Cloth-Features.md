@@ -1,1 +1,30 @@
--Placeholder-
+Cloth adds extensive features in varying parts of the game:
+
+#### QOL/Commands
+- backported lighting system from beta to lessen chunk lighting errors
+- `/kill` to kill a player (Vanilla implementation is bugged)
+- `/heal` to heal a player
+- ingame read out of `/help`
+- `/sleepvote` for sleep-vote related commands
+- Check for, and remove invalid item ids from player inventory on join
+- lua scripting system for plugins (Stitch)
+- `/give` takes a string name for each block, the string -> id mappings are specififyable in the cloth config file `blocks.mappings`
+- `/giveid` added to take raw block ID input
+- 
+
+#### Server Properties
+- seed support with the `seed`property <integer>
+- experimental support for "amplified" terrain by exposing octave multipliers in properties `OctaveMultiplierA`,  `OctaveMultiplierB', and  `OctaveMultiplierC` <integer>
+- `usemineonlinebackend` <boolean> : if true, cloth will use a technique similar to mine-online's to use modern Mojang session server for online-mode authentication
+- `motd` <string> this string is printed whenever a player joins in the form <string> <joining player's name>
+#### Gamerules
+Cloth adds another property file to the game called `server.gamerules`. Gamerules are adjustments to the gameplay and QOL tweaks that dont require a server reload to see changes.
+
+- announcedeath <boolean> : If cloth should announce when a player dies
+- inversemobspawnrate <integer> : Controls the chance a mob will spawn on a given tick. Lower values = higher rates
+- domobgriefing <boolean> : if creepers should cause an explosion on death
+- dosleepvote <boolean> : if the sleepvote system should be active
+- inverseskeletonjockeyspawnrate <integer> : the chance for a skeleton jockey to spawn on a spider. Lower values = higher rates
+- itemidblacklist <string> : Contains a string of blocked item ids, seperated by spaces.
+- domobtrample <boolean> : if non-player entities should trample crops.
+- 
