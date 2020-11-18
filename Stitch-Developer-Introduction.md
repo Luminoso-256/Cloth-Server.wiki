@@ -19,3 +19,6 @@ In order to  allow you to interface with the game and its systems, Stitch provid
 
 ###### hooks
  `OnServerInit` : Called when Cloth's main class is loaded, before the Minecraft server class is initialized and the gameloop started.
+
+#### Example Plugin
+The cloth repository has an [example plugin ](https://github.com/Luminoso-256/Cloth-Server/blob/main/example_plugin.lua). Feel free to take a look!
