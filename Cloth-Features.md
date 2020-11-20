@@ -15,6 +15,7 @@ Cloth adds extensive features in varying parts of the game:
 
 #### Server Properties
 - seed support with the `seed`property <integer>
+- `doleafdecay` <boolean> : If cloth should use a simplified leaf decay algorithm.
 - experimental support for "amplified" terrain by exposing octave multipliers in properties `OctaveMultiplierA`,  `OctaveMultiplierB', and  `OctaveMultiplierC` <integer>
 - `usemineonlinebackend` <boolean> : if true, cloth will use a technique similar to mine-online's to use modern Mojang session server for online-mode authentication
 - `motd` <string> this string is printed whenever a player joins in the form <string> <joining player's name>
