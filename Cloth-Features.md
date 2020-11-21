@@ -14,7 +14,8 @@ Cloth adds extensive features in varying parts of the game:
 - `/version` - reports the cloth version
 - a optional whitelist. Player names are stored in `whitelist.txt`, and the whitelist is enabled with the `usewhitelist` gamerule.
 #### Server Properties
-- seed support with the `seed`property <integer>
+- seed support with the `seed`property <string/integer>
+
 - `doleafdecay` <boolean> : If cloth should use a simplified leaf decay algorithm.
 - experimental support for "amplified" terrain by exposing octave multipliers in properties `OctaveMultiplierA`,  `OctaveMultiplierB', and  `OctaveMultiplierC` <integer>
 - `usemineonlinebackend` <boolean> : if true, cloth will use a technique similar to mine-online's to use modern Mojang session server for online-mode authentication
