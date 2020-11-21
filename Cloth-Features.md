@@ -12,7 +12,7 @@ Cloth adds extensive features in varying parts of the game:
 - `/giveid` added to take raw block ID input
 - `/tpcord` - teleports a given player to a specified set of cords
 - `/version` - reports the cloth version
-
+- a optional whitelist. Player names are stored in `whitelist.txt`, and the whitelist is enabled with the `usewhitelist` gamerule.
 #### Server Properties
 - seed support with the `seed`property <integer>
 - `doleafdecay` <boolean> : If cloth should use a simplified leaf decay algorithm.
