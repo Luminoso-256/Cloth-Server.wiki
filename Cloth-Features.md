@@ -12,14 +12,16 @@ Cloth adds extensive features in varying parts of the game:
 - `/giveid` added to take raw block ID input
 - `/tpcord` - teleports a given player to a specified set of cords
 - `/version` - reports the cloth version
+- `/gamerule` - change gamerules in game in the format <gamerule> <value>
 - a optional whitelist. Player names are stored in `whitelist.txt`, and the whitelist is enabled with the `usewhitelist` gamerule.
+- [preview] cause aware death messages. ex: Redbunny1 went off with a bang for an explosion
 #### Server Properties
 - seed support with the `seed`property <string/integer>
 
 - `doleafdecay` <boolean> : If cloth should use a simplified leaf decay algorithm.
 - experimental support for "amplified" terrain by exposing octave multipliers in properties `OctaveMultiplierA`,  `OctaveMultiplierB', and  `OctaveMultiplierC` <integer>
 - `usemineonlinebackend` <boolean> : if true, cloth will use a technique similar to mine-online's to use modern Mojang session server for online-mode authentication
-- `motd` <string> this string is printed whenever a player joins in the form <string> <joining player's name>
+- `motd` <string> this string is printed whenever a player joins. use %player% to inject the players name and %world% to inject the world name.
 #### Gamerules
 Cloth adds another property file to the game called `server.gamerules`. Gamerules are adjustments to the gameplay and QOL tweaks that dont require a server reload to see changes.
 
@@ -30,4 +32,4 @@ Cloth adds another property file to the game called `server.gamerules`. Gamerule
 - inverseskeletonjockeyspawnrate <integer> : the chance for a skeleton jockey to spawn on a spider. Lower values = higher rates
 - itemidblacklist <string> : Contains a string of blocked item ids, seperated by spaces.
 - domoderntrample <boolean> : if crop trampling should work like it does in modern versions.
-- 
+- freezetime <boolean> : if cloth should freeze time
