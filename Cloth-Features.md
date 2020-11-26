@@ -13,8 +13,10 @@ Cloth adds extensive features in varying parts of the game:
 - `/tpcord` - teleports a given player to a specified set of cords
 - `/version` - reports the cloth version
 - `/gamerule` - change gamerules in game in the format <gamerule> <value>
-- a optional whitelist. Player names are stored in `whitelist.txt`, and the whitelist is enabled with the `usewhitelist` gamerule.
-- [preview] cause aware death messages. ex: Redbunny1 went off with a bang for an explosion
+-  Advancement system. Similar to modern minecraft. Enable with gamerule `enableadvancements`
+-  cause aware death messages. ex: Redbunny1 went off with a bang for an explosion
+- `/advancements` - lists all advancements and shows the ones you have
+- `/grantadvancement` - grant a given advancement id to yourself. ex. `/grant advancement inventory.diamond`. 
 #### Server Properties
 - seed support with the `seed`property <string/integer>
 
